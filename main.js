@@ -9,7 +9,7 @@ const printMembers = () => {
 
 printMembers();
 
-const countMembers = () => {
+const countMembers = () => members.length;
 
     const findByCity = (city) => {
         const result = [];
@@ -21,4 +21,3 @@ const countMembers = () => {
 
     console.log("Jäseniä yhteensä:", countMembers());
     console.log("Oulussa:", findByCity("Oulu"));
-}
