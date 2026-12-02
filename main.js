@@ -8,7 +8,7 @@ const printMembers = () => {
 };
 
 printMembers();
-//kommentti
+
 const countMembers = () => {
 
     const findByCity = (city) => {
